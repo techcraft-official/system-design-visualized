@@ -1,0 +1,35 @@
+# 07 — Partitioning vs Sharding & Consistent Hashing
+
+## Phân biệt nhanh bằng sơ đồ
+
+```mermaid
+flowchart TD
+    subgraph PART["Partitioning (vẫn trên 1 Database node)"]
+        T1["Bảng orders (logic)"] --> P1["orders_2026_11"]
+        T1 --> P2["orders_2026_12"]
+        T1 --> P3["orders_2027_01"]
+    end
+    subgraph SHARD["Sharding (chia sang nhiều máy chủ độc lập)"]
+        R["App / Router (Consistent Hashing)"] --> D1["Shard DB 1 (user 0..33%)"]
+        R --> D2["Shard DB 2 (user 34..66%)"]
+        R --> D3["Shard DB 3 (user 67..100%)"]
+    end
+```
+
+## Thang bậc nâng cấp đúng thứ tự (đừng nhảy thẳng lên Sharding!)
+
+1. **Tối ưu Query & Index** (`EXPLAIN`, Covering Index, giảm N+1).
+2. **Read Replica** (tách tải đọc báo cáo/dashboard ra khỏi Primary).
+3. **Caching** (Redis cho hot read ít đổi).
+4. **Partitioning** (chia bảng theo tháng/quý ngay trên 1 PostgreSQL Primary — giúp `DROP` lịch sử cực nhanh và thu nhỏ working set index).
+5. **Sharding** *(biện pháp cuối cùng!)* khi **lượng ghi hoặc dung lượng** vượt hẳn khả năng của 1 node phần cứng mạnh.
+
+## Bẫy chết người khi Sharding sớm
+
+- **Cross-shard `JOIN` và transaction phân tán:** phá vỡ đơn giản của ACID cục bộ; bắt buộc thiết kế lại theo shard key (`tenant_id` / `user_id`).
+- **Hot Shard (Celebrity Problem):** nếu shard theo `merchant_id`, 1 siêu shop chiếm `60%` traffic sẽ đốt cháy riêng Shard #2 trong khi các shard khác rảnh rỗi.
+- **Rebalancing tốn kém:** khi thêm/bớt node vật lý, hash đơn giản `key % N` làm di chuyển gần như toàn bộ dữ liệu → dùng **Consistent Hashing** (kèm virtual nodes) để chỉ dịch chuyển `~1/N` key.
+
+---
+
+Đọc thêm: [`database-internals`](https://github.com/techcraft-official/database-internals) · [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)

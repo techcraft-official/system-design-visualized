@@ -1,0 +1,32 @@
+# System Design Visualized (Tiếng Việt)
+
+> Thư viện sơ đồ kiến trúc hệ thống bằng **Mermaid** (hiển thị trực tiếp ngay trên GitHub), đi kèm bảng so sánh **trade-off**, **khi nào nên dùng / không nên dùng** và **các cạm bẫy Production** thực tế.
+
+Triết lý của **TechCraft**: Không vẽ sơ đồ đẹp để "nhét thêm hộp Redis/Kafka". Mỗi thành phần được thêm vào đều phải trả lời được: *bỏ nó đi thì điều gì hỏng, và giữ nó lại thì ta phải trả giá gì?*
+
+---
+
+## Danh mục `8` sơ đồ System Design cốt lõi
+
+| # | Sơ đồ | Quyết định kiến trúc trọng tâm |
+|---:|---|---|
+| **01** | [Caching Strategies & Stampede](./diagrams/01-caching-strategies.md) | `Cache-Aside` vs `Write-Through` vs `Write-Behind`, `Singleflight` & TTL Jitter |
+| **02** | [Rate Limiting Algorithms](./diagrams/02-rate-limiting-algorithms.md) | `Fixed Window` burst trap vs `Sliding Window`, `Token Bucket`, `Leaky Bucket` |
+| **03** | [Realtime Communication](./diagrams/03-realtime-communication.md) | `Polling` vs `SSE` vs `WebSocket` — vì sao Chat AI ưu tiên SSE? |
+| **04** | [Load Balancer, API Gateway & CDN](./diagrams/04-load-balancer-api-gateway-cdn.md) | `L4` vs `L7`, Reverse Proxy vs CDN, giữ Gateway mỏng để không thành bottleneck |
+| **05** | [Async Messaging: Kafka vs RabbitMQ](./diagrams/05-async-messaging-kafka-vs-rabbitmq.md) | Work Queue vs Append-Only Log, Rebalance Storm, DLQ & Poison Pill |
+| **06** | [Pagination: OFFSET vs Cursor](./diagrams/06-pagination-offset-vs-cursor.md) | Vì sao `OFFSET 100.000` giết DB và cách dùng Keyset kèm tie-breaker ID |
+| **07** | [Partitioning vs Sharding](./diagrams/07-partitioning-vs-sharding.md) | Khi nào chỉ cần Partitioning 1 node, Consistent Hashing & bẫy cross-shard |
+| **08** | [Modular Monolith vs Microservices](./diagrams/08-modular-monolith-vs-microservices.md) | Ranh giới module, đường tách Strangler Fig & ngưỡng quy mô team |
+
+---
+
+## Liên kết hệ sinh thái TechCraft
+
+- **Lộ trình học:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
+- **Pattern chịu lỗi:** [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns)
+- **Xử lý sự cố:** [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook)
+- **Đào sâu Database:** [`database-internals`](https://github.com/techcraft-official/database-internals)
+- **TechCraft Dev Insider (5 phần mở miễn phí):** [patreon.com/cw/techcraft_official](https://www.patreon.com/cw/techcraft_official?source=github)
+
+Giấy phép: [MIT](./LICENSE)
