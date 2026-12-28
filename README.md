@@ -6,6 +6,18 @@ Triết lý của **TechCraft**: Không vẽ sơ đồ đẹp để "nhét thêm
 
 ---
 
+## Kiến trúc Request Production tổng quan
+
+```mermaid
+flowchart LR
+  C["Client"] --> CDN["CDN / Edge"]
+  CDN --> GW["Load Balancer & API Gateway"]
+  GW --> SVC["Stateless API Service"]
+  SVC --> REDIS["Redis Cache (Singleflight + Jitter)"]
+  SVC --> DB["Primary DB (Keyset + Lock)"]
+  SVC --> MQ["Message Broker (Kafka / RabbitMQ + DLQ)"]
+```
+
 ## Danh mục `8` sơ đồ System Design cốt lõi
 
 | # | Sơ đồ | Quyết định kiến trúc trọng tâm |
