@@ -31,6 +31,6 @@ flowchart LR
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên giúp phân vai L4/L7, Gateway và CDN rõ ràng; bản đầy đủ phân tích connection reuse, TLS termination, chính sách cache biên và cách giữ Gateway không thành điểm nghẽn.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
 > - **Tài liệu liên quan trên GitHub:** [`engineering-cheatsheets/http-status-and-timeouts.md`](https://github.com/techcraft-official/engineering-cheatsheets/blob/main/cheatsheets/http-status-and-timeouts.md)

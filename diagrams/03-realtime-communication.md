@@ -43,6 +43,6 @@ sequenceDiagram
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này phác thảo sự khác biệt giữa Polling, SSE và WebSocket; bản chuyên sâu mổ xẻ giới hạn kết nối đồng thời, backpressure, reconnect storm và vận hành qua reverse proxy.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
 > - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap/01-networking-http`](https://github.com/techcraft-official/backend-engineering-roadmap/blob/main/01-networking-http/README.md)
