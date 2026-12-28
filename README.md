@@ -25,8 +25,8 @@ Triết lý của **TechCraft**: Không vẽ sơ đồ đẹp để "nhét thêm
 
 > *Mỗi sơ đồ Mermaid ở đây tóm gọn mental model và trade-off cốt lõi trên 1 trang. Để học trọn bộ cách thiết kế kiến trúc, phân tích dữ liệu và xử lý edge case ở quy mô Production:*
 
-- **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327?view=expanded&source=github) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709?view=expanded&source=github) · [Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303?view=expanded&source=github)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+- **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://dub.sh/cta-insider) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327?view=expanded&source=github) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709?view=expanded&source=github) · [Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303?view=expanded&source=github)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`database-internals`](https://github.com/techcraft-official/database-internals)
 
 Giấy phép: [MIT](./LICENSE)
