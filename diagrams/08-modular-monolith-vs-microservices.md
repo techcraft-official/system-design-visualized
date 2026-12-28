@@ -38,4 +38,7 @@ Một lệnh gọi hàm nội bộ mất **`~100 nanoseconds`**. Khi tách thàn
 
 ---
 
-Đọc thêm: [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) · [TechCraft Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ này nêu khung chọn kiến trúc theo ranh giới module; series chuyên sâu phân tích data ownership, tách dịch vụ theo Strangler Fig và đánh đổi vận hành dài hạn.
+> - **Đọc chuyên sâu:** [Data Architecture (Dev Insider · trọn bộ P1–P20)](https://www.patreon.com/collection/2451327?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Tài liệu liên quan trên GitHub:** [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns)

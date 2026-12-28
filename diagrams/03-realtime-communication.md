@@ -42,4 +42,7 @@ sequenceDiagram
 
 ---
 
-Đọc thêm: [`backend-engineering-roadmap/01-networking-http`](https://github.com/techcraft-official/backend-engineering-roadmap/blob/main/01-networking-http/README.md) · [TechCraft Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này phác thảo sự khác biệt giữa Polling, SSE và WebSocket; bản chuyên sâu mổ xẻ giới hạn kết nối đồng thời, backpressure, reconnect storm và vận hành qua reverse proxy.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap/01-networking-http`](https://github.com/techcraft-official/backend-engineering-roadmap/blob/main/01-networking-http/README.md)

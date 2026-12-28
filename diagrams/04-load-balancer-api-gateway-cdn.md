@@ -30,4 +30,7 @@ flowchart LR
 
 ---
 
-Xem thêm: [`engineering-cheatsheets/http-status-and-timeouts.md`](https://github.com/techcraft-official/engineering-cheatsheets/blob/main/cheatsheets/http-status-and-timeouts.md) · [TechCraft Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên giúp phân vai L4/L7, Gateway và CDN rõ ràng; bản đầy đủ phân tích connection reuse, TLS termination, chính sách cache biên và cách giữ Gateway không thành điểm nghẽn.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Tài liệu liên quan trên GitHub:** [`engineering-cheatsheets/http-status-and-timeouts.md`](https://github.com/techcraft-official/engineering-cheatsheets/blob/main/cheatsheets/http-status-and-timeouts.md)

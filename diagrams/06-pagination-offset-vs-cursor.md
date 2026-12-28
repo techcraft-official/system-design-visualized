@@ -35,4 +35,7 @@ flowchart LR
 
 ---
 
-Đọc thêm: [`database-internals/01-storage-pages-and-btree`](https://github.com/techcraft-official/database-internals/blob/main/01-storage-pages-and-btree/README.md) · [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên chỉ rõ vì sao OFFSET sâu tốn I/O; bản chuyên sâu đi kỹ vào keyset traversal với tie-breaker, ổn định thứ tự khi có insert đồng thời và benchmark kế hoạch thực thi.
+> - **Đọc chuyên sâu:** [Database Optimization (Dev Insider · mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)
+> - **Tài liệu liên quan trên GitHub:** [`database-internals/01-storage-pages-and-btree`](https://github.com/techcraft-official/database-internals/blob/main/01-storage-pages-and-btree/README.md)
