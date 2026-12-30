@@ -39,5 +39,5 @@ flowchart TD
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bảng này so sánh nhanh Work Queue và Append-Only Log; series chuyên sâu đào sâu consumer offset, rebalance storm, event ordering và thiết kế consumer idempotent.
 > - **Đọc chuyên sâu:** [Event Sourcing & CQRS (Dev Insider · trọn bộ P1–P30)](https://www.patreon.com/collection/2388709)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
+> - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [Retry Storm & Poison Pill DLQ](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/05-retry-storm-poison-pill-dlq.md)

@@ -30,5 +30,5 @@ Fixed Window đếm theo khung giờ cứng (`00:00–00:59`, `01:00–01:59`), 
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bản vẽ trên so sánh 4 thuật toán giới hạn lưu lượng ở mức nền; nội dung đầy đủ đi sâu độ chính xác phân tán trên Redis, xử lý burst hợp lệ và cô lập theo tenant.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
+> - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`distributed-systems-patterns/03-retry-backoff-full-jitter.md`](https://github.com/techcraft-official/distributed-systems-patterns/blob/main/patterns/03-retry-backoff-full-jitter.md)

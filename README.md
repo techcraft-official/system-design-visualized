@@ -9,7 +9,9 @@ Triết lý của **TechCraft**: Không vẽ sơ đồ đẹp để "nhét thêm
 > **Điều gì xảy ra khi hàng nghìn request cùng gặp cache miss?**
 > [Đọc ví dụ miễn phí](./diagrams/01-caching-strategies.md) · [Học tiếp với Backend Internals trên Dev Insider](https://www.patreon.com/collection/2114789)
 >
-> [Bài tập trên TechCraft Hub · Khóa link đã cache trong 10 giây](https://techcraft-official.github.io/awesome-engineering/repo/system-design-primer/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+> [Thử trực tiếp · Khóa link trong 10 giây](https://techcraft-official.github.io/playgrounds/cache/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+>
+> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
 ## Kiến trúc Request Production tổng quan
 
