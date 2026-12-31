@@ -13,6 +13,9 @@ Triết lý của **TechCraft**: Không vẽ sơ đồ đẹp để "nhét thêm
 >
 > [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
+**[Engineering Decision Records](engineering-decision-records/README.md)** · [English](engineering-decision-records/README.en.md)
+Sáu quyết định kiến trúc có điều kiện xem xét lại.
+
 ## Kiến trúc Request Production tổng quan
 
 ```mermaid
