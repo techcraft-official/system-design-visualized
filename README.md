@@ -11,7 +11,7 @@ Triết lý của **TechCraft**: Không vẽ sơ đồ đẹp để "nhét thêm
 >
 > [Thử trực tiếp · Khóa link trong 10 giây](https://techcraft-official.github.io/playgrounds/cache/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
-> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
+> [English · Revoke a cached link in 10 seconds](https://techcraft-official.github.io/playgrounds/cache/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 **[Engineering Decision Records](engineering-decision-records/README.md)** · [English](engineering-decision-records/README.en.md)
 Sáu quyết định kiến trúc có điều kiện xem xét lại.
