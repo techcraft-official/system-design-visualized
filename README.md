@@ -48,7 +48,7 @@ flowchart LR
 > *Mỗi sơ đồ Mermaid ở đây tóm gọn mental model và trade-off cốt lõi trên 1 trang. Để học trọn bộ cách thiết kế kiến trúc, phân tích dữ liệu và xử lý edge case ở quy mô Production:*
 
 - **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709) · [Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`database-internals`](https://github.com/techcraft-official/database-internals)
 
 Giấy phép: [MIT](./LICENSE)

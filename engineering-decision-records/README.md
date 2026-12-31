@@ -21,6 +21,7 @@ Báo cáo lấy 90% bảng mỗi đêm. Giữ quét tuần tự nếu ít trang 
 Email không quyết định kết quả thanh toán. Ghi outbox cùng giao dịch, chấp nhận email trễ và xử lý trùng. Theo dõi tuổi thư cũ nhất. Nếu cần xác thực ngay, thiết kế luồng riêng.
 
 [Thử tình huống liên quan](https://techcraft-official.github.io/awesome-engineering/repo/awesome-scalability/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-decision-records)
+[Học tiếp trên Udemy · Payment System](https://dub.sh/payment-udemy)
 
 ## ADR-04 · PostgreSQL hay kho tài liệu?
 

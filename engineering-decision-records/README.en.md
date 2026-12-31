@@ -21,6 +21,7 @@ A nightly report reads 90% of rows. Keep a sequential scan if it touches fewer p
 Payment does not depend on email. Commit an outbox entry with the order and handle duplicates. Track oldest-mail age. Revisit for time-critical verification messages.
 
 [Try the related exercise](https://techcraft-official.github.io/awesome-engineering/repo/awesome-scalability/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-decision-records)
+[Payment System Design · From Checkout to Reconciliation (English)](https://dub.sh/payment-udemy-en)
 
 ## ADR-04 · PostgreSQL or a document store?
 
