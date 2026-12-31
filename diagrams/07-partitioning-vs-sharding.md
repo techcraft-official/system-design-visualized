@@ -34,5 +34,5 @@ flowchart TD
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này tóm gọn ranh giới giữa chia bảng 1 node và sharding; bản đầy đủ hướng dẫn chọn partition key, xử lý cross-shard query và tiêu chí quyết định trước khi tách node.
 > - **Đọc chuyên sâu:** [Production Database Design (Dev Insider · trọn bộ P1–P35)](https://www.patreon.com/collection/2489303)
-> - **Xem giáo trình và học phí:** [Production Database Design (Udemy · xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+> - **Xem giáo trình và học phí:** [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`database-internals`](https://github.com/techcraft-official/database-internals)
