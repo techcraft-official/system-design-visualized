@@ -2,9 +2,9 @@
 
 > Thư viện sơ đồ kiến trúc hệ thống bằng **Mermaid** (hiển thị trực tiếp ngay trên GitHub), đi kèm bảng so sánh **trade-off**, **khi nào nên dùng / không nên dùng** và **các cạm bẫy Production** thực tế.
 
-**Ví dụ thực tế** · 10.000 request cùng gặp cache miss cho một key. Gom các lần đọc trùng trong mỗi tiến trình có thể giảm tải database, nhưng nhiều tiến trình vẫn có thể cùng truy vấn.
+**Ví dụ thực tế** · Mô hình giả lập với 10.000 lượt đọc cùng key trên 8 tiến trình. Nếu mỗi lượt trượt cache đều đọc DB, có 10.000 lần đọc. Nếu mỗi tiến trình gom các yêu cầu đồng thời cho key đó, chỉ còn 8 lần khi cả 8 tiến trình đều có yêu cầu và mỗi nhóm chồng lấp hoàn toàn.
 
-**Example** · 10,000 requests miss the same key. Coalescing reads per process reduces database load, but multiple processes can still issue concurrent queries.
+**Example** · Model 10,000 simultaneous misses on one key across eight processes. One database read per miss means 10,000 reads. Coalescing in each process yields eight reads if every process participates and each group fully overlaps.
 
 [Thử mô phỏng](https://techcraft-official.github.io/playgrounds/stampede/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=system-design-visualized) · [Try the simulation](https://techcraft-official.github.io/playgrounds/stampede/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=system-design-visualized)
 
