@@ -53,6 +53,23 @@ flowchart LR
 
 ---
 
+## Tự kiểm chứng · Reproduce the result
+
+Stampede · Trong một tiến trình, gộp 8 lượt đọc cùng khóa còn một lượt gọi nguồn. [Xem sơ đồ cache](./diagrams/01-caching-strategies.md).
+
+Stampede · Origin reads in one process, 8 → 1.
+
+[Chạy 6 lab bằng Python](https://github.com/techcraft-official/production-incident-handbook/tree/main/production-failure-labs) · [Run the six labs](https://github.com/techcraft-official/production-incident-handbook/blob/main/production-failure-labs/README.en.md)
+
+Trong thư mục `production-failure-labs` · From the lab directory
+
+```sh
+python -X utf8 labs.py stampede --lang vi
+python -X utf8 labs.py stampede --lang en
+```
+
+Kết quả mô phỏng · Simulated results, not production benchmarks.
+
 ## Học tiếp · Further study
 
 Thử thiết kế đường đọc khi hàng nghìn request cùng trượt cache. *Design a read path for thousands of simultaneous cache misses.*
