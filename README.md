@@ -13,7 +13,7 @@ Triết lý của **TechCraft**: Không vẽ sơ đồ đẹp để "nhét thêm
 ---
 
 > **Điều gì xảy ra khi hàng nghìn request cùng gặp cache miss?**
-> [Đọc ví dụ miễn phí](./diagrams/01-caching-strategies.md) · [Học tiếp với Backend Internals trên Dev Insider](https://www.patreon.com/collection/2114789)
+> [Đọc ví dụ miễn phí](./diagrams/01-caching-strategies.md)
 >
 > [Thử trực tiếp · Khóa link trong 10 giây](https://techcraft-official.github.io/playgrounds/cache/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
@@ -53,12 +53,25 @@ flowchart LR
 
 ---
 
-## Liên kết hệ sinh thái TechCraft
+## Học tiếp · Further study
 
-> *Mỗi sơ đồ Mermaid ở đây tóm gọn mental model và trade-off cốt lõi trên 1 trang. Để học trọn bộ cách thiết kế kiến trúc, phân tích dữ liệu và xử lý edge case ở quy mô Production:*
+Thử thiết kế đường đọc khi hàng nghìn request cùng trượt cache. *Design a read path for thousands of simultaneous cache misses.*
 
-- **TechCraft Dev Insider (Patreon):** [Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789) · [Backend Internals](https://www.patreon.com/collection/2114789) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709) · [Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+- [Dev Insider · Data Architecture (VI)](https://www.patreon.com/collection/2451327)
+- [Udemy · Backend Engineering (VI)](https://dub.sh/backend-udemy)
+
+<details>
+<summary>Khám phá tài liệu khác · More resources</summary>
+
+- [Dev Insider · Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789)
+- [Dev Insider · Backend Internals](https://www.patreon.com/collection/2114789)
+- [Dev Insider · Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709)
+- [Dev Insider · Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303)
+- [Udemy · Production Database Design](https://dub.sh/db-design-udemy)
+- [Udemy · Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+
+</details>
+
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`database-internals`](https://github.com/techcraft-official/database-internals)
 
 Giấy phép: [MIT](./LICENSE)
