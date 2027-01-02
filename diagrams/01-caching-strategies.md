@@ -35,6 +35,8 @@ sequenceDiagram
 
 ---
 
+> **Thử trên TechCraft Hub** · [Gộp lượt đọc khi cache hết hạn](https://techcraft-official.github.io/playgrounds/stampede/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_01) · **EN** [Coalesce cache misses](https://techcraft-official.github.io/playgrounds/stampede/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_01)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ này gói gọn luồng Cache-Aside và Singleflight trên 1 trang; bản chuyên sâu phân tích versioned invalidation, trade-off nhất quán và kịch bản chịu tải đột biến.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

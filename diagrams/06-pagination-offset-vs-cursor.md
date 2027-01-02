@@ -47,6 +47,45 @@ Với [OFFSET](https://www.postgresql.org/docs/current/queries-limit.html), Post
 
 ---
 
+<details>
+<summary>Thử trên máy · Chèn đơn 107 giữa hai lần đọc / Run locally · Insert order 107 between reads</summary>
+
+Python 3.13.3 · SQLite 3.49.1 · 2027-01-02 · Dữ liệu giả lập / Synthetic data
+
+```python
+import sqlite3
+db = sqlite3.connect(":memory:")
+db.execute("CREATE TABLE orders(id INTEGER PRIMARY KEY)")
+db.executemany("INSERT INTO orders VALUES (?)",
+               [(i,) for i in range(101, 107)])
+def page(tail="", offset=0):
+    sql = "SELECT id FROM orders " + tail
+    sql += " ORDER BY id DESC LIMIT 3 OFFSET ?"
+    return [r[0] for r in db.execute(sql, (offset,))]
+first = page()
+db.execute("INSERT INTO orders VALUES (107)")
+second = page(offset=3)
+cursor = page("WHERE id < 104")
+assert first == [106, 105, 104]
+assert second == [104, 103, 102]
+assert cursor == [103, 102, 101]
+print(first, second, cursor)
+```
+
+Kết quả / Output
+
+```text
+[106, 105, 104] [104, 103, 102] [103, 102, 101]
+```
+
+104 lặp lại với OFFSET. Nếu cột sắp xếp thay đổi giữa hai lần đọc, cursor cũng có thể bỏ sót dòng.
+
+OFFSET repeats 104. A mutable sort key can also cause a cursor to skip rows.
+
+</details>
+
+> **Thử trên TechCraft Hub** · [Chèn đơn 107 và đọc trang kế tiếp](https://techcraft-official.github.io/playgrounds/pagination/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_06) · **EN** [Insert order 107 and fetch the next page](https://techcraft-official.github.io/playgrounds/pagination/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_06)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên chỉ rõ vì sao OFFSET sâu tốn I/O; bản chuyên sâu đi kỹ vào keyset traversal với tie-breaker, ổn định thứ tự khi có insert đồng thời và benchmark kế hoạch thực thi.
 > - **Đọc chuyên sâu:** [Database Optimization (Dev Insider)](https://www.patreon.com/collection/2555584)
 > - **Xem giáo trình và học phí:** [Database Internals (Udemy)](https://dub.sh/database-udemy)

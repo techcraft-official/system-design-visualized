@@ -37,6 +37,8 @@ flowchart TD
 
 ---
 
+> **Thử trên TechCraft Hub** · [Đo độ dài hàng đợi](https://techcraft-official.github.io/playgrounds/queue/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_05) · **EN** [Model queue growth](https://techcraft-official.github.io/playgrounds/queue/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_05)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bảng này so sánh nhanh Work Queue và Append-Only Log; series chuyên sâu đào sâu consumer offset, rebalance storm, event ordering và thiết kế consumer idempotent.
 > - **Đọc chuyên sâu:** [Event Sourcing & CQRS (Dev Insider · trọn bộ P1–P30)](https://www.patreon.com/collection/2388709)
 > - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

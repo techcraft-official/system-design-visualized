@@ -38,6 +38,8 @@ Một lệnh gọi hàm nội bộ mất **`~100 nanoseconds`**. Khi tách thàn
 
 ---
 
+> **Thử trên TechCraft Hub** · [Xác định ranh giới dịch vụ](https://techcraft-official.github.io/awesome-engineering/repo/awesome-microservices/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_08) · **EN** [Explore service boundaries](https://techcraft-official.github.io/awesome-engineering/repo/awesome-microservices/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_08)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ này nêu khung chọn kiến trúc theo ranh giới module; series chuyên sâu phân tích data ownership, tách dịch vụ theo Strangler Fig và đánh đổi vận hành dài hạn.
 > - **Đọc chuyên sâu:** [Data Architecture (Dev Insider · trọn bộ P1–P20)](https://www.patreon.com/collection/2451327)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

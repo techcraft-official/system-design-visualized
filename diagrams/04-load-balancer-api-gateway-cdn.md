@@ -30,6 +30,8 @@ flowchart LR
 
 ---
 
+> **Thử trên TechCraft Hub** · [Bớt một máy khi đang có tải](https://techcraft-official.github.io/playgrounds/load-balancer/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_04) · **EN** [Remove a server under load](https://techcraft-official.github.io/playgrounds/load-balancer/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_04)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên giúp phân vai L4/L7, Gateway và CDN rõ ràng; bản đầy đủ phân tích connection reuse, TLS termination, chính sách cache biên và cách giữ Gateway không thành điểm nghẽn.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

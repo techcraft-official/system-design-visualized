@@ -28,6 +28,8 @@ Fixed Window đếm theo khung giờ cứng (`00:00–00:59`, `01:00–01:59`), 
 
 ---
 
+> **Thử trên TechCraft Hub** · [Đặt ngưỡng cho API](https://techcraft-official.github.io/playgrounds/rate-limit/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_02) · **EN** [Set an API rate limit](https://techcraft-official.github.io/playgrounds/rate-limit/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_02)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bản vẽ trên so sánh 4 thuật toán giới hạn lưu lượng ở mức nền; nội dung đầy đủ đi sâu độ chính xác phân tán trên Redis, xử lý burst hợp lệ và cô lập theo tenant.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

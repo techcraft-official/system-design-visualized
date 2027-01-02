@@ -32,6 +32,8 @@ flowchart TD
 
 ---
 
+> **Thử trên TechCraft Hub** · [Tìm nút thắt khi tăng tải](https://techcraft-official.github.io/awesome-engineering/repo/awesome-scalability/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_07) · **EN** [Find a scaling bottleneck](https://techcraft-official.github.io/awesome-engineering/repo/awesome-scalability/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_07)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này tóm gọn ranh giới giữa chia bảng 1 node và sharding; bản đầy đủ hướng dẫn chọn partition key, xử lý cross-shard query và tiêu chí quyết định trước khi tách node.
 > - **Đọc chuyên sâu:** [Production Database Design (Dev Insider · trọn bộ P1–P35)](https://www.patreon.com/collection/2489303)
 > - **Xem giáo trình và học phí:** [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)

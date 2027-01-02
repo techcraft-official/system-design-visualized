@@ -4,9 +4,9 @@
 
 **Ví dụ thực tế** · Mô hình giả lập với 10.000 lượt đọc cùng key trên 8 tiến trình. Nếu mỗi lượt trượt cache đều đọc DB, có 10.000 lần đọc. Nếu mỗi tiến trình gom các yêu cầu đồng thời cho key đó, chỉ còn 8 lần khi cả 8 tiến trình đều có yêu cầu và mỗi nhóm chồng lấp hoàn toàn.
 
-**Example** · Model 10,000 simultaneous misses on one key across eight processes. One database read per miss means 10,000 reads. Coalescing in each process yields eight reads if every process participates and each group fully overlaps.
-
 [Thử mô phỏng](https://techcraft-official.github.io/playgrounds/stampede/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=system-design-visualized) · [Try the simulation](https://techcraft-official.github.io/playgrounds/stampede/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=system-design-visualized)
+
+**Example** · Model 10,000 simultaneous misses on one key across eight processes. One database read per miss means 10,000 reads. Coalescing in each process yields eight reads if every process participates and each group fully overlaps.
 
 Triết lý của **TechCraft**: Không vẽ sơ đồ đẹp để "nhét thêm hộp Redis/Kafka". Mỗi thành phần được thêm vào đều phải trả lời được: *bỏ nó đi thì điều gì hỏng, và giữ nó lại thì ta phải trả giá gì?*
 

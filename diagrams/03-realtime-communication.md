@@ -42,6 +42,8 @@ sequenceDiagram
 
 ---
 
+> **Thử trên TechCraft Hub** · [Đối soát khi mất webhook](https://techcraft-official.github.io/cases/payment-pending/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_03) · **EN** [Reconcile a lost webhook](https://techcraft-official.github.io/cases/payment-pending/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=design_03)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này phác thảo sự khác biệt giữa Polling, SSE và WebSocket; bản chuyên sâu mổ xẻ giới hạn kết nối đồng thời, backpressure, reconnect storm và vận hành qua reverse proxy.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
